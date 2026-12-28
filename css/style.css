@@ -81,12 +81,12 @@ h1{font-size:clamp(48px,6vw,76px);line-height:1.02;letter-spacing:-4px;margin-bo
 .section-index{margin-bottom:17px}
 .intro h2,.section-heading h2,.partner-copy h2,.impact h2,.faq-grid h2,.contact-grid h2{font-size:clamp(35px,4.3vw,53px);line-height:1.08;letter-spacing:-2.2px;margin-bottom:22px;color:var(--ink)}
 .muted-heading{color:#39d4e7}
-.intro-text{font-size:16px;line-height:1.85;color:#5c6a7e;max-width:710px;margin:0}
+.intro-text{font-size:16px;line-height:1.85;color:#0d1525;max-width:710px;margin:0}
 .programmes{padding:25px 0 115px}
 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:48px}
 .section-heading h2{margin-bottom:0}
 .blue-text{color:var(--blue)}
-.section-aside{max-width:310px;color:#6e7b8f;font-size:13px;line-height:1.8;margin:0 0 4px}
+.section-aside{max-width:310px;color:#0d1525;font-size:13px;line-height:1.8;margin:0 0 4px}
 .programme-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .programme-card{position:relative;min-height:435px;padding:21px 19px 23px;background:#fff;border:1px solid #e2e8f1;transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden}
 .programme-card:hover{transform:translateY(-6px);border-color:#b5d1ff;box-shadow:0 18px 45px rgba(20,48,88,.09)}
@@ -132,7 +132,7 @@ h1{font-size:clamp(48px,6vw,76px);line-height:1.02;letter-spacing:-4px;margin-bo
 .flow-arrow{color:var(--blue);font-size:20px;text-align:center}
 .school-partner{padding:110px 0}
 .partner-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px}
-.partner-copy>p:not(.section-index){max-width:430px;color:#66758a;font-size:14px;line-height:1.8;margin:0 0 28px}
+.partner-copy>p:not(.section-index){max-width:430px;color:#0d1525;font-size:14px;line-height:1.8;margin:0 0 28px}
 .button-dark{background:var(--ink);color:white}
 .button-dark:hover{background:#142744}
 .partner-list{border-top:1px solid #dce4ef}
@@ -151,7 +151,7 @@ h1{font-size:clamp(48px,6vw,76px);line-height:1.02;letter-spacing:-4px;margin-bo
 .faq-section{padding:110px 0}
 .faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:100px}
 .faq-grid h2{margin-bottom:18px}
-.faq-intro{max-width:300px;color:#718096;font-size:12px;line-height:1.8;margin-bottom:22px}
+.faq-intro{max-width:300px;color:#0d1525;font-size:12px;line-height:1.8;margin-bottom:22px}
 .dark-link{color:#15233a}
 .faq-list{border-top:1px solid #dce4ef}
 .faq-list details{border-bottom:1px solid #dce4ef;padding:20px 0}
