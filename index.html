@@ -3,29 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <title>botxlab — Robotics Education for Schools</title>
-  <link rel="icon" type="image/png" href="/assets/logo/logo.png">
-<link rel="shortcut icon" type="image/png" href="/assets/logo/logo.png">
+  <meta name="theme-color" content="#040b16">
+  <title>BotXLab — Robotics, AI &amp; STEM Education for Schools</title>
   <meta name="description" content="Bring practical robotics education to your school with hands-on programmes in robotics, coding, electronics, AI and IoT.">
-  <meta property="og:title" content="botxlab — Build. Xplore. Learn.">
+  <meta property="og:title" content="BotXLab — Build. Xplore. Learn.">
   <meta property="og:description" content="Practical robotics education and competition mentoring for schools.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="botxlab home">
-        <img class="brand-logo" src="assets/logo/logo.png" alt="BOT X LAB circular logo">
+      <a class="brand" href="#top" aria-label="BotXLab home">
+        <img class="brand-logo" src="assets/logo/logo.png" alt="BotXLab circular logo">
       </a>
 
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span>
+        <span></span><span></span><span></span>
       </button>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
@@ -40,192 +40,170 @@
 
   <main id="main">
     <section class="hero section-dark" id="top">
+      <div class="hero-ambient" aria-hidden="true"></div>
       <div class="hero-grid container">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> ROBOTICS <span class="eyebrow-separator">•</span> STEM <span class="eyebrow-separator">•</span> INNOVATION</div>
-          <h1>Tomorrow’s ideas.<br><span class="gradient-text">Built by students.</span></h1>
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>ROBOTICS</span>
+            <span class="eyebrow-separator">•</span>
+            <span>STEM</span>
+            <span class="eyebrow-separator">•</span>
+            <span>INNOVATION</span>
+          </div>
+          <h1>Tomorrow’s ideas.<br>Built by <span class="cyan-word">students.</span></h1>
           <p class="hero-lead">Hands-on Robotics, AI &amp; STEM programmes for schools — from classroom learning to national and international competitions.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#programmes">Explore programmes <span aria-hidden="true">→</span></a>
-            <a class="button button-outline" href="#contact"><span class="whatsapp-mini" aria-hidden="true">◉</span> Talk to our team</a>
+            <a class="button button-outline" href="https://wa.me/919969407199?text=Hello%20BotXLab%2C%20I%27d%20like%20to%20discuss%20a%20school%20programme." target="_blank" rel="noopener noreferrer">
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.7 6L.2 24l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.3-.4a9.8 9.8 0 1 1 8.5 4.7Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6s-.7-1.6-.9-2.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.5Z"/></svg>
+              Talk to our team
+            </a>
           </div>
-          <div class="hero-proof hero-features">
-            <div class="hero-feature"><span class="feature-icon" aria-hidden="true">♧</span><span>robotics<br>programmes</span></div>
-            <div class="hero-feature"><span class="feature-icon code-icon" aria-hidden="true">&lt;/&gt;</span><span>AI &amp; coding<br>education</span></div>
-            <div class="hero-feature"><span class="feature-icon layers-icon" aria-hidden="true">▱</span><span>STEM lab<br>setup</span></div>
-            <div class="hero-feature"><span class="feature-icon trophy-icon" aria-hidden="true">♜</span><span>competition<br>mentorship</span></div>
+
+          <div class="hero-features" aria-label="BotXLab services">
+            <div class="hero-feature">
+              <svg class="feature-svg" viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="12" width="24" height="20" rx="5"/><path d="M20 6v6M16 6h8M4 19v7M36 19v7M14 21h.1M26 21h.1M15 27h10"/></svg>
+              <span>Robotics<br>Programmes</span>
+            </div>
+            <div class="hero-feature">
+              <svg class="feature-svg" viewBox="0 0 40 40" aria-hidden="true"><path d="m14 11-9 9 9 9M26 11l9 9-9 9M23 7l-6 26"/></svg>
+              <span>AI &amp; Coding<br>Education</span>
+            </div>
+            <div class="hero-feature">
+              <svg class="feature-svg" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 5 15 8-15 8-15-8 15-8ZM5 20l15 8 15-8M5 27l15 8 15-8"/></svg>
+              <span>STEM Lab<br>Setup</span>
+            </div>
+            <div class="hero-feature">
+              <svg class="feature-svg" viewBox="0 0 40 40" aria-hidden="true"><path d="M12 6h16v8c0 8-4 12-8 12s-8-4-8-12V6ZM12 10H6v4c0 5 3 8 8 8M28 10h6v4c0 5-3 8-8 8M20 26v7M13 35h14"/></svg>
+              <span>Competition<br>Mentorship</span>
+            </div>
           </div>
         </div>
-
-
       </div>
-      <svg class="hero-wave" viewBox="0 0 1600 420" preserveAspectRatio="none" aria-hidden="true">
-        <defs><linearGradient id="waveLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00dbe8" stop-opacity="0"/><stop offset=".48" stop-color="#00dbe8"/><stop offset="1" stop-color="#00f4ff"/></linearGradient><linearGradient id="waveGlow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e7f2" stop-opacity=".18"/><stop offset="1" stop-color="#00e7f2" stop-opacity="0"/></linearGradient></defs>
-        <path class="wave-fill" d="M0 360 C250 330 410 325 600 280 S900 205 1100 210 S1370 80 1600 15 L1600 420 L0 420Z"/>
-        <path class="wave-path" d="M0 360 C250 330 410 325 600 280 S900 205 1100 210 S1370 80 1600 15"/>
-        <path class="wave-grid" d="M0 390 L1600 70 M0 420 L1600 100 M120 420 L1600 140 M360 420 L1600 180 M600 420 L1600 220 M840 420 L1600 260 M1080 420 L1600 300 M1320 420 L1600 340 M0 340 L1600 340 M0 375 L1600 375"/>
+
+      <svg class="hero-wave" viewBox="0 0 1600 460" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="botxWaveLine" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#08dce8" stop-opacity="0"/>
+            <stop offset=".35" stop-color="#287bff"/>
+            <stop offset=".7" stop-color="#08dce8"/>
+            <stop offset="1" stop-color="#6ef6ff"/>
+          </linearGradient>
+        </defs>
+        <path class="wave-path" d="M0 430 C230 405 360 390 520 350 S800 270 1000 280 S1330 130 1600 25"/>
       </svg>
-      <div class="hero-bottom-line"></div>
     </section>
 
     <section class="intro section-light">
-      <div class="container intro-grid">
+      <div class="container intro-grid reveal">
         <p class="section-index">01 / THE BOTXLAB IDEA</p>
         <div>
           <h2>Make technology<br><span class="muted-heading">something they can touch.</span></h2>
-          <p class="intro-text">botxlab partners with schools to make robotics and emerging technology part of the learning experience. Students explore concepts through real components, guided challenges and projects they can proudly demonstrate.</p>
+          <p class="intro-text">BotXLab partners with schools to make robotics and emerging technology part of the learning experience. Students explore concepts through real components, guided challenges, and projects they can proudly demonstrate.</p>
         </div>
       </div>
     </section>
 
     <section class="programmes section-light" id="programmes">
       <div class="container">
-        <div class="section-heading">
-          <div>
-  <p class="section-index">02 / WHAT WE TEACH</p>
-  <h2>Learning that moves<br>from <span class="blue-text">curiosity to capability.</span></h2>
-  <p class="section-aside">Structured for school learners. Adapted to your students’ age, experience and learning goals.</p>
-</div>
+        <div class="section-heading reveal">
+          <div class="section-heading-copy">
+            <p class="section-index">02 / WHAT WE TEACH</p>
+            <h2>Learning that moves<br>from <span class="blue-text">curiosity to capability.</span></h2>
+            <p class="section-aside">Structured for school learners. Adapted to your students’ age, experience, and learning goals.</p>
+          </div>
         </div>
 
         <div class="programme-grid">
-          <article class="programme-card featured">
+          <article class="programme-card featured reveal">
             <div class="card-topline"><span>01</span><span class="card-label">CORE PROGRAMME</span></div>
-            <div class="programme-art art-robot"><div class="art-circle"></div><div class="art-chip">BOT<br>BUILD</div><i class="art-node n1"></i><i class="art-node n2"></i></div>
+            <div class="programme-art art-robot">
+              <div class="art-circle"></div>
+              <div class="art-chip">BOT<br>BUILD</div>
+              <i class="art-node n1"></i>
+              <i class="art-node n2"></i>
+            </div>
             <h3>Robotics &amp; Coding</h3>
-            <p>Build, wire and programme robots. Understand how motors, sensors and logic work together to bring a machine to life.</p>
+            <p>Build, wire, and programme robots. Understand how motors, sensors, and logic work together to bring a machine to life.</p>
             <ul class="tag-list"><li>Robot builds</li><li>Motors &amp; sensors</li><li>Programming</li></ul>
           </article>
 
-          <article class="programme-card">
+          <article class="programme-card reveal">
             <div class="card-topline"><span>02</span><span class="card-label">ENGINEERING</span></div>
-            <div class="programme-art art-circuit"><div class="circuit-board"><span></span><span></span><span></span><b>PCB</b></div></div>
+            <div class="programme-art art-circuit">
+              <div class="circuit-board"><b>PCB</b></div>
+            </div>
             <h3>Electronics &amp; IoT</h3>
-            <p>Explore circuits, microcontrollers and connected devices through practical experiments and smart-system projects.</p>
+            <p>Explore circuits, microcontrollers, and connected devices through practical experiments and smart-system projects.</p>
             <ul class="tag-list"><li>Arduino</li><li>ESP32</li><li>Smart systems</li></ul>
           </article>
 
-          <article class="programme-card">
+          <article class="programme-card reveal">
             <div class="card-topline"><span>03</span><span class="card-label">EMERGING TECH</span></div>
-            <div class="programme-art art-ai"><div class="ai-orb"><span>AI</span></div><i></i><i></i><i></i></div>
+            <div class="programme-art art-ai">
+              <div class="ai-orb"><span>AI</span></div>
+              <i></i><i></i><i></i>
+            </div>
             <h3>AI &amp; Automation</h3>
-            <p>Introduce students to intelligent systems, automation and age-appropriate AI applications through guided projects.</p>
+            <p>Introduce students to intelligent systems, automation, and age-appropriate AI applications through guided projects.</p>
             <ul class="tag-list"><li>AI concepts</li><li>Automation</li><li>Applications</li></ul>
           </article>
 
-          <article class="programme-card">
+          <article class="programme-card reveal">
             <div class="card-topline"><span>04</span><span class="card-label">ADVANCED TRACK</span></div>
-            <div class="programme-art art-arena"><div class="arena-ring"></div><div class="arena-bot">B<span>X</span></div><div class="arena-line"></div></div>
+            <div class="programme-art art-arena">
+              <div class="arena-ring"></div>
+              <div class="arena-bot">B<span>X</span></div>
+              <div class="arena-line"></div>
+            </div>
             <h3>Competition Mentoring</h3>
-            <p>Prepare motivated student teams for robotics challenges with focused support in design, programming, testing and strategy.</p>
+            <p>Prepare motivated student teams for robotics challenges with focused support in design, programming, testing, and strategy.</p>
             <ul class="tag-list"><li>WRO</li><li>FTC pathways</li><li>Team mentoring</li></ul>
           </article>
         </div>
-        <p class="micro-note">Programme content and complexity are tailored to the school’s grade groups, timetable and available facilities.</p>
+        <p class="micro-note">Programme content and complexity are tailored to the school’s grade groups, timetable, and available facilities.</p>
       </div>
     </section>
 
     <section class="approach section-dark" id="approach">
       <div class="container">
-        <div class="section-heading heading-light">
-          <div><p class="section-index">03 / HOW STUDENTS LEARN</p><h2>Not just watching.<br><span class="gradient-text">Making, testing, improving.</span></h2></div>
-          <p class="section-aside">A practical learning cycle that helps students connect classroom concepts with real engineering experiences.</p>
-        </div>
-        <div class="learning-flow">
-          <article><span class="flow-number">01</span><div class="flow-icon">⌁</div><h3>Explore</h3><p>Ask questions, understand the challenge and discover the components.</p></article>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <article><span class="flow-number">02</span><div class="flow-icon">⌘</div><h3>Build</h3><p>Assemble mechanisms, connect electronics and create a working model.</p></article>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <article><span class="flow-number">03</span><div class="flow-icon">⌁</div><h3>Code</h3><p>Programme behaviour, test inputs and make the robot respond.</p></article>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <article><span class="flow-number">04</span><div class="flow-icon">↗</div><h3>Improve</h3><p>Debug, refine and present what was learned and created.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="school-partner section-light" id="schools">
-      <div class="container partner-grid">
-        <div class="partner-copy">
-          <p class="section-index">04 / BUILT AROUND YOUR SCHOOL</p>
-          <h2>A robotics programme<br>that fits <span class="blue-text">your school.</span></h2>
-          <p>Every school has a different timetable, student mix and starting point. We work with your team to shape a programme that fits your goals and facilities.</p>
-          <a class="button button-dark" href="#contact">Discuss your school’s needs <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="partner-list">
-          <div class="partner-item"><span>01</span><div><h3>Regular school programmes</h3><p>Recurring sessions with a planned learning pathway and practical projects.</p></div></div>
-          <div class="partner-item"><span>02</span><div><h3>Workshops &amp; demo days</h3><p>A focused introduction to robotics that lets students experience building first-hand.</p></div></div>
-          <div class="partner-item"><span>03</span><div><h3>Robotics lab enablement</h3><p>Guidance on kits, equipment, learning resources and getting a school robotics space started.</p></div></div>
-          <div class="partner-item"><span>04</span><div><h3>Competition team support</h3><p>Focused mentoring for schools developing teams for robotics competitions.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="impact section-dark">
-      <div class="container impact-grid">
-        <div><p class="section-index">05 / THE OUTCOME</p><h2>Skills that go<br><span class="gradient-text">beyond the robot.</span></h2></div>
-        <div class="outcome-grid">
-          <div><b>01</b><h3>Problem-solving</h3><p>Break a challenge into steps and work towards a solution.</p></div>
-          <div><b>02</b><h3>Engineering thinking</h3><p>Understand how parts, systems and ideas work together.</p></div>
-          <div><b>03</b><h3>Creative confidence</h3><p>Turn an idea into a prototype and explain how it works.</p></div>
-          <div><b>04</b><h3>Collaboration</h3><p>Plan, build, test and learn together as a team.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq-section section-light" id="faq">
-      <div class="container faq-grid">
-        <div><p class="section-index">06 / FAQs</p><h2>Good questions.<br><span class="muted-heading">Clear answers.</span></h2><p class="faq-intro">Want to understand how a programme could work at your school? Start a conversation with our team.</p><a class="text-link dark-link" href="#contact">Ask us directly <span aria-hidden="true">↗</span></a></div>
-        <div class="faq-list">
-          <details><summary>Which age groups can participate?</summary><p>We can design age-appropriate learning pathways for different school grade groups. The topics, kits and project complexity are agreed with the school.</p></details>
-          <details><summary>Do students need prior robotics experience?</summary><p>No. Introductory programmes can start with the basics. Advanced and competition tracks can be designed for students with previous experience.</p></details>
-          <details><summary>Does the school need to have a robotics lab?</summary><p>Not necessarily. We can discuss a programme using portable learning kits, or help the school plan the equipment needed for a dedicated robotics space.</p></details>
-          <details><summary>Can the programme run during regular school hours?</summary><p>Yes. Session frequency and scheduling can be discussed around the school timetable and academic calendar.</p></details>
-          <details><summary>How can our school get a proposal?</summary><p>Share your school name, location, student age group and requirements through the enquiry form. Our team can then discuss a suitable programme.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section section-dark" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <p class="section-index">07 / START A CONVERSATION</p>
-          <h2>Let’s bring robotics<br><span class="gradient-text">into your school.</span></h2>
-          <p class="contact-lead">Tell us what your school is looking to build. We’ll connect with you to understand the requirement and discuss a suitable next step.</p>
-          <div class="contact-direct"><span class="direct-icon">↗</span><div><small>EMAIL</small><a href="mailto:botxlab.team@gmail.com">botxlab.team@gmail.com</a></div></div>
-          <div class="contact-direct"><span class="direct-icon">↗</span><div><small>PHONE / WHATSAPP</small><a href="tel:+919969407199">+91 99694 07199</a></div></div>
-        </div>
-
-        <form class="enquiry-form" id="enquiry-form">
-          <div class="form-heading"><span>BOTXLAB / SCHOOL ENQUIRY</span><small>* REQUIRED FIELDS</small></div>
-          <label for="name">Your name <em>*</em><input id="name" name="name" autocomplete="name" placeholder="Name" required></label>
-          <label for="school">School name <em>*</em><input id="school" name="school" autocomplete="organization" placeholder="Name of your school" required></label>
-          <div class="form-row">
-            <label for="role">I am a <em>*</em><select id="role" name="role" required><option value="School representative">School representative</option><option value="Principal / Management">Principal / Management</option><option value="Teacher / Coordinator">Teacher / Coordinator</option><option value="Parent">Parent</option></select></label>
-            <label for="interest">Interested in <em>*</em><select id="interest" name="interest" required><option value="School robotics programme">Robotics programme</option><option value="Robotics workshop">Workshop</option><option value="Robotics lab setup">Robotics lab setup</option><option value="Competition mentoring">Competition mentoring</option><option value="AI, IoT and coding">AI, IoT &amp; coding</option></select></label>
+        <div class="section-heading heading-light reveal">
+          <div class="section-heading-copy">
+            <p class="section-index index-cyan">03 / HOW STUDENTS LEARN</p>
+            <h2>Not just watching.<br><span class="gradient-text">Making, testing, improving.</span></h2>
+            <p class="section-aside">A practical learning cycle that helps students connect classroom concepts with real engineering experiences.</p>
           </div>
-          <label for="message">Anything we should know? <span class="optional">(optional)</span><textarea id="message" name="message" rows="3" placeholder="Student grades, location, expected start date..."></textarea></label>
-          <button class="button button-primary form-submit" type="submit">Send enquiry on WhatsApp <span aria-hidden="true">↗</span></button>
-          <p class="form-privacy">Your details are used only to respond to this enquiry.</p>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
+        </div>
 
-  <footer class="site-footer">
-    <div class="container footer-main">
-      <a class="brand footer-brand" href="#top" aria-label="botxlab home"><img class="brand-logo" src="assets/logo/logo.png" alt="BOT X LAB circular logo"></a>
-      <p>Practical robotics education<br>for curious minds and future builders.</p>
-      <a class="footer-top" href="#top">BACK TO TOP ↑</a>
-    </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> botxlab. All rights reserved.</span><span>ROBOTICS EDUCATION FOR SCHOOLS</span></div>
-  </footer>
-
-  <a class="whatsapp-float" href="https://wa.me/919969407199?text=Hello%20BotXLab%2C%20I%27d%20like%20to%20enquire%20about%20robotics%20education%20for%20a%20school." target="_blank" rel="noopener noreferrer" aria-label="Chat with BotXLab on WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.7 6L.2 24l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.3-.4a9.8 9.8 0 1 1 8.5 4.7Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6s-.7-1.6-.9-2.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.5Z"/></svg>
-    <span>WhatsApp</span>
-  </a>
-
-  <script src="js/script.js"></script>
-</body>
-</html>
+        <div class="learning-flow">
+          <article class="reveal">
+            <span class="flow-number">01</span>
+            <div class="flow-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+            <h3>Explore</h3>
+            <p>Ask questions, understand the challenge, and discover the components.</p>
+          </article>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <article class="reveal">
+            <span class="flow-number">02</span>
+            <div class="flow-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 12 4 7.5M12 12l8-4.5M12 12v9"/></svg>
+            </div>
+            <h3>Build</h3>
+            <p>Assemble mechanisms, connect electronics, and create a working model.</p>
+          </article>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <article class="reveal">
+            <span class="flow-number">03</span>
+            <div class="flow-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
+            </div>
+            <h3>Code</h3>
+            <p>Programme behaviour, test inputs, and make the robot respond.</p>
+          </article>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <article class="reveal">
+            <span class="flow-number">04</span>
+            <div class="flow-icon" aria-hidden="true">
