@@ -569,4 +569,115 @@ h1, h2, h3 { font-family: var(--font-head); }
     transition-duration: 0.01ms !important;
   }
   .reveal { opacity: 1; transform: none; }
+  /* Editorial Stacked Rows */
+.editorial-rows {
+  border-top: 1px solid var(--line-light);
+  margin-top: 36px;
+}
+
+.ed-row {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 32px;
+  align-items: start;
+  padding: 40px 12px;
+  border-bottom: 1px solid var(--line-light);
+  transition: background 0.22s ease, padding-left 0.22s var(--ease);
+}
+
+.ed-row:hover {
+  background: #ffffff;
+  padding-left: 20px;
+}
+
+.ed-index {
+  font: 700 clamp(32px, 3vw, 44px)/1 var(--font-head);
+  color: #cbd7e6;
+  letter-spacing: -0.04em;
+  transition: color 0.22s ease;
+}
+
+.ed-row:hover .ed-index {
+  color: var(--blue);
+}
+
+.ed-kicker,
+.ed-sublabel {
+  font: 700 10px/1.4 var(--font-body);
+  letter-spacing: 1.6px;
+  color: var(--blue);
+  margin: 0 0 10px;
+}
+
+.ed-sublabel {
+  color: #7d8ea6;
+}
+
+.ed-main h3 {
+  font-size: clamp(22px, 2.2vw, 28px);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.ed-desc {
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: #54647a;
+  max-width: 480px;
+  margin: 0;
+}
+
+.ed-projects ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.ed-projects li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.ed-projects li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 6px;
+  height: 2px;
+  background: var(--blue);
+}
+
+@media (max-width: 900px) {
+  .ed-row {
+    grid-template-columns: 64px 1fr;
+    gap: 16px 24px;
+    padding: 32px 8px;
+  }
+  .ed-projects {
+    grid-column: 2;
+    margin-top: 4px;
+  }
+}
+
+@media (max-width: 560px) {
+  .ed-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 28px 0;
+  }
+  .ed-row:hover {
+    padding-left: 0;
+    background: transparent;
+  }
+  .ed-projects {
+    grid-column: 1;
+  }
+}
 }
