@@ -416,12 +416,25 @@ h1, h2, h3 { font-family: var(--font-head); }
   margin-top: 32px;
 }
 .mq-head {
+  width: min(var(--container), calc(100% - 64px));
+  margin: 0 auto 18px;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   padding-bottom: 12px;
-  margin-bottom: 18px;
   border-bottom: 1px solid var(--line-light);
+}
+
+@media (max-width: 760px) {
+  .mq-head {
+    width: calc(100% - 36px);
+  }
+}
+
+@media (max-width: 480px) {
+  .mq-head {
+    width: calc(100% - 28px);
+  }
 }
 .mq-head h3 {
   margin: 0;
