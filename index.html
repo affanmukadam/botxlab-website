@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/logo/favicon.png">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,6 +32,7 @@
         <a href="#programmes">Programmes</a>
         <a href="#approach">Our approach</a>
         <a href="#schools">For schools</a>
+        <a href="#gallery">Gallery</a>
         <a href="#faq">FAQs</a>
         <a class="nav-cta" href="#contact">Talk to our team <span aria-hidden="true">↗</span></a>
       </nav>
@@ -191,51 +192,37 @@
 
     <section class="approach section-dark" id="approach">
       <div class="container">
-        <div class="section-heading heading-light reveal">
-          <div class="section-heading-copy">
-            <p class="section-index index-cyan">03 / HOW STUDENTS LEARN</p>
-            <h2>Not just watching.<br><span class="gradient-text">Making, testing, improving.</span></h2>
-            <p class="section-aside">A practical learning cycle that helps students connect classroom concepts with real engineering experiences.</p>
-          </div>
+        <div class="ed-quote-wrap">
+          <p class="section-index index-cyan">03 / HOW STUDENTS LEARN</p>
+          <blockquote class="ed-pullquote">
+            “Not just watching.<br>
+            <span class="gradient-text">Making, testing, improving.</span>”
+          </blockquote>
+          <p class="ed-quote-sub">A practical learning cycle that helps students connect classroom concepts with real engineering experiences.</p>
         </div>
 
-        <div class="learning-flow">
-          <article class="reveal">
-            <span class="flow-number">01</span>
-            <div class="flow-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            </div>
+        <ol class="ed-cycle-row">
+          <li>
+            <span class="cycle-num">01</span>
             <h3>Explore</h3>
             <p>Ask questions, understand the challenge, and discover the components.</p>
-          </article>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <article class="reveal">
-            <span class="flow-number">02</span>
-            <div class="flow-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 12 4 7.5M12 12l8-4.5M12 12v9"/></svg>
-            </div>
+          </li>
+          <li>
+            <span class="cycle-num">02</span>
             <h3>Build</h3>
             <p>Assemble mechanisms, connect electronics, and create a working model.</p>
-          </article>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <article class="reveal">
-            <span class="flow-number">03</span>
-            <div class="flow-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
-            </div>
+          </li>
+          <li>
+            <span class="cycle-num">03</span>
             <h3>Code</h3>
             <p>Programme behaviour, test inputs, and make the robot respond.</p>
-          </article>
-          <div class="flow-arrow" aria-hidden="true">→</div>
-          <article class="reveal">
-            <span class="flow-number">04</span>
-            <div class="flow-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </div>
+          </li>
+          <li>
+            <span class="cycle-num">04</span>
             <h3>Improve</h3>
             <p>Debug, refine, and present what was learned and created.</p>
-          </article>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -256,10 +243,136 @@
       </div>
     </section>
 
+    <section class="gallery-section section-light" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-heading-copy">
+            <p class="section-index">05 / IN THE FIELD</p>
+            <h2>Real classrooms.<br><span class="blue-text">Real builds &amp; feedback.</span></h2>
+          </div>
+        </div>
+
+        <div class="gm-filters" role="tablist" aria-label="Filter gallery">
+          <button class="gm-tab is-active" type="button" data-filter="all">All</button>
+          <button class="gm-tab" type="button" data-filter="student">Student Training</button>
+          <button class="gm-tab" type="button" data-filter="teacher">Teacher Training</button>
+          <button class="gm-tab" type="button" data-filter="competition">Competitions</button>
+          <button class="gm-tab" type="button" data-filter="seminar">Seminars &amp; Workshops</button>
+        </div>
+
+        <div class="gm-mosaic-list">
+          <div class="gm-group" data-category="student">
+            <div class="gm-group-head">
+              <h3>Student Training</h3>
+              <span>04 PHOTOS</span>
+            </div>
+            <div class="gm-mosaic-grid">
+              <button class="gm-tile gm-span-2" type="button" data-src="assets/gallery/student-1.jpg" data-label="Student Training">
+                <img src="assets/gallery/student-1.jpg" alt="Student training session" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/student-2.jpg" data-label="Student Training">
+                <img src="assets/gallery/student-2.jpg" alt="Student training session" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/student-3.jpg" data-label="Student Training">
+                <img src="assets/gallery/student-3.jpg" alt="Student training session" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/student-4.jpg" data-label="Student Training">
+                <img src="assets/gallery/student-4.jpg" alt="Student training session" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="gm-group" data-category="teacher">
+            <div class="gm-group-head">
+              <h3>Teacher Training</h3>
+              <span>03 PHOTOS</span>
+            </div>
+            <div class="gm-mosaic-grid gm-cols-3">
+              <button class="gm-tile" type="button" data-src="assets/gallery/teacher-1.jpg" data-label="Teacher Training">
+                <img src="assets/gallery/teacher-1.jpg" alt="Teacher training program" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/teacher-2.jpg" data-label="Teacher Training">
+                <img src="assets/gallery/teacher-2.jpg" alt="Teacher training program" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/teacher-3.jpg" data-label="Teacher Training">
+                <img src="assets/gallery/teacher-3.jpg" alt="Teacher training program" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="gm-group" data-category="competition">
+            <div class="gm-group-head">
+              <h3>Competitions</h3>
+              <span>04 PHOTOS</span>
+            </div>
+            <div class="gm-mosaic-grid">
+              <button class="gm-tile gm-span-2" type="button" data-src="assets/gallery/competition-1.jpg" data-label="Competitions">
+                <img src="assets/gallery/competition-1.jpg" alt="Robotics competition" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/competition-2.jpg" data-label="Competitions">
+                <img src="assets/gallery/competition-2.jpg" alt="Robotics competition" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/competition-3.jpg" data-label="Competitions">
+                <img src="assets/gallery/competition-3.jpg" alt="Robotics competition" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/competition-4.jpg" data-label="Competitions">
+                <img src="assets/gallery/competition-4.jpg" alt="Robotics competition" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="gm-group" data-category="seminar">
+            <div class="gm-group-head">
+              <h3>Seminars &amp; Workshops</h3>
+              <span>03 PHOTOS</span>
+            </div>
+            <div class="gm-mosaic-grid gm-cols-3">
+              <button class="gm-tile" type="button" data-src="assets/gallery/seminar-1.jpg" data-label="Seminars & Workshops">
+                <img src="assets/gallery/seminar-1.jpg" alt="Robotics seminar and workshop" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/seminar-2.jpg" data-label="Seminars & Workshops">
+                <img src="assets/gallery/seminar-2.jpg" alt="Robotics seminar and workshop" loading="lazy">
+              </button>
+              <button class="gm-tile" type="button" data-src="assets/gallery/seminar-3.jpg" data-label="Seminars & Workshops">
+                <img src="assets/gallery/seminar-3.jpg" alt="Robotics seminar and workshop" loading="lazy">
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gm-proof-strip">
+          <p class="section-index" style="margin-bottom:20px;">VOICES FROM OUR SESSIONS</p>
+          <div class="gm-proof-grid">
+            <blockquote class="gm-quote">
+              <p>“Our students went from reading about circuits to actually wiring and debugging their own obstacle-avoiding bots within weeks.”</p>
+              <footer>
+                <strong>Science Coordinator</strong>
+                <span>Partner School · Student Training</span>
+              </footer>
+            </blockquote>
+            <blockquote class="gm-quote">
+              <p>“The teacher training programme was practical and jargon-free. Our faculty now feels confident guiding lab sessions independently.”</p>
+              <footer>
+                <strong>School Principal</strong>
+                <span>Partner School · Teacher Training</span>
+              </footer>
+            </blockquote>
+            <blockquote class="gm-quote">
+              <p>“Watching real prototypes respond live sparked more curiosity and questions than a month of classroom slides.”</p>
+              <footer>
+                <strong>Academic Lead</strong>
+                <span>Workshop &amp; Seminar Partner</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="impact section-dark">
       <div class="container impact-grid">
         <div class="reveal">
-          <p class="section-index index-cyan">05 / THE OUTCOME</p>
+          <p class="section-index index-cyan">06 / THE OUTCOME</p>
           <h2>Skills that go<br><span class="gradient-text">beyond the robot.</span></h2>
         </div>
         <div class="outcome-grid reveal">
@@ -274,7 +387,7 @@
     <section class="faq-section section-light" id="faq">
       <div class="container faq-grid">
         <div class="reveal">
-          <p class="section-index">06 / FAQs</p>
+          <p class="section-index">07 / FAQs</p>
           <h2>Good questions.<br><span class="muted-heading">Clear answers.</span></h2>
           <p class="faq-intro">Want to understand how a programme could work at your school? Start a conversation with our team.</p>
           <a class="text-link dark-link" href="#contact">Ask us directly <span aria-hidden="true">↗</span></a>
@@ -292,7 +405,7 @@
     <section class="contact-section section-dark" id="contact">
       <div class="container contact-grid">
         <div class="reveal">
-          <p class="section-index index-cyan">07 / START A CONVERSATION</p>
+          <p class="section-index index-cyan">08 / START A CONVERSATION</p>
           <h2>Let’s bring robotics<br><span class="gradient-text">into your school.</span></h2>
           <p class="contact-lead">Tell us what your school is looking to build. We’ll connect with you to understand the requirement and discuss a suitable next step.</p>
           <div class="contact-direct">
@@ -351,11 +464,18 @@
     </div>
   </footer>
 
+  <!-- Lightbox Modal -->
+  <div class="gm-lightbox" id="gm-lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="gm-lb-close" type="button" aria-label="Close">&times;</button>
+    <img class="gm-lb-img" id="gm-lb-img" src="" alt="">
+    <p class="gm-lb-label" id="gm-lb-label"></p>
+  </div>
+
   <a class="whatsapp-float" href="https://wa.me/919969407199?text=Hello%20BotXLab%2C%20I%27d%20like%20to%20enquire%20about%20robotics%20education%20for%20a%20school." target="_blank" rel="noopener noreferrer" aria-label="Chat with BotXLab on WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.7 6L.2 24l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.3-.4a9.8 9.8 0 1 1 8.5 4.7Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6s-.7-1.6-.9-2.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.5Z"/></svg>
     <span>WhatsApp</span>
   </a>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=3"></script>
 </body>
 </html>

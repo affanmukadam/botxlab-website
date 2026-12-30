@@ -1,114 +1,117 @@
-(() => {
-  "use strict";
+// Set current year in footer
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  const WHATSAPP_NUMBER = "919969407199";
-  const header = document.getElementById("site-header");
-  const menuButton = document.querySelector(".menu-toggle");
-  const nav = document.querySelector(".primary-nav");
+// Header scroll shadow
+const header = document.getElementById('site-header');
+window.addEventListener('scroll', () => {
+  if (header) header.classList.toggle('scrolled', window.scrollY > 24);
+}, { passive: true });
 
-  const closeMenu = () => {
-    if (!nav || !menuButton) return;
-    nav.classList.remove("is-open");
-    menuButton.setAttribute("aria-expanded", "false");
-    menuButton.setAttribute("aria-label", "Open navigation");
-  };
+// Mobile menu toggle
+const menuToggle = document.querySelector('.menu-toggle');
+const primaryNav = document.getElementById('primary-nav');
 
-  // Mobile navigation
-  if (menuButton && nav) {
-    menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
-      menuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
-      nav.classList.toggle("is-open", !isOpen);
-    });
-
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", closeMenu);
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMenu();
-    });
-  }
-
-  // Header scroll state
-  if (header) {
-    const updateHeader = () => {
-      header.classList.toggle("scrolled", window.scrollY > 16);
-    };
-    updateHeader();
-    window.addEventListener("scroll", updateHeader, { passive: true });
-  }
-
-  // Subtle hero spotlight following mouse
-  const hero = document.querySelector(".hero");
-  if (hero && window.matchMedia("(pointer: fine)").matches) {
-    hero.addEventListener("pointermove", (event) => {
-      const rect = hero.getBoundingClientRect();
-      const x = ((event.clientX - rect.left) / rect.width) * 100;
-      const y = ((event.clientY - rect.top) / rect.height) * 100;
-      hero.style.setProperty("--mouse-x", `${x.toFixed(1)}%`);
-      hero.style.setProperty("--mouse-y", `${y.toFixed(1)}%`);
-    });
-  }
-
-  // Scroll reveal animations
-  const reveals = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && reveals.length) {
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
-    );
-    reveals.forEach((el) => observer.observe(el));
-  } else {
-    reveals.forEach((el) => el.classList.add("is-visible"));
-  }
-
-  // WhatsApp enquiry form
-  const form = document.getElementById("enquiry-form");
-  const status = document.getElementById("form-status");
-
-  if (form) {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-
-      const data = new FormData(form);
-      const name = String(data.get("name") || "").trim();
-      const school = String(data.get("school") || "").trim();
-      const role = String(data.get("role") || "").trim();
-      const interest = String(data.get("interest") || "").trim();
-      const message = String(data.get("message") || "").trim();
-
-      const lines = [
-        "Hello BotXLab, I would like to enquire about robotics education for our school.",
-        "",
-        `Name: ${name}`,
-        `School: ${school}`,
-        `Role: ${role}`,
-        `Interested in: ${interest}`,
-        message ? `Additional details: ${message}` : ""
-      ].filter(Boolean);
-
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
-      if (status) status.textContent = "Opening WhatsApp with your enquiry…";
-      window.open(url, "_blank", "noopener,noreferrer");
-    });
-  }
-
-  // Dynamic footer year
-  const year = document.getElementById("year");
-  if (year) year.textContent = String(new Date().getFullYear());
-
-  // Close mobile nav on resize back to desktop
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 760) closeMenu();
+if (menuToggle && primaryNav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = primaryNav.classList.toggle('is-open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
   });
-})();
+
+  primaryNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      primaryNav.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+// Hero mouse spotlight
+const hero = document.querySelector('.hero');
+if (hero && window.matchMedia('(pointer: fine)').matches) {
+  hero.addEventListener('mousemove', (e) => {
+    const rect = hero.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    hero.style.setProperty('--mouse-x', `${x.toFixed(1)}%`);
+    hero.style.setProperty('--mouse-y', `${y.toFixed(1)}%`);
+  });
+}
+
+// Gallery category filters
+const gmTabs = document.querySelectorAll('.gm-tab');
+const gmGroups = document.querySelectorAll('.gm-group');
+
+gmTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    const filter = tab.dataset.filter;
+    gmTabs.forEach((t) => t.classList.remove('is-active'));
+    tab.classList.add('is-active');
+
+    gmGroups.forEach((group) => {
+      const match = filter === 'all' || group.dataset.category === filter;
+      group.classList.toggle('is-hidden', !match);
+    });
+  });
+});
+
+// Lightbox viewer
+const lb = document.getElementById('gm-lightbox');
+const lbImg = document.getElementById('gm-lb-img');
+const lbLabel = document.getElementById('gm-lb-label');
+const lbClose = document.querySelector('.gm-lb-close');
+
+document.querySelectorAll('.gm-tile').forEach((tile) => {
+  tile.addEventListener('click', () => {
+    if (!lb || !lbImg || !lbLabel) return;
+    lbImg.src = tile.dataset.src || '';
+    lbImg.alt = tile.dataset.label || '';
+    lbLabel.textContent = tile.dataset.label || '';
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+  });
+});
+
+function closeLightbox() {
+  if (!lb || !lbImg) return;
+  lb.classList.remove('is-open');
+  lb.setAttribute('aria-hidden', 'true');
+  lbImg.src = '';
+}
+
+if (lbClose) lbClose.addEventListener('click', closeLightbox);
+if (lb) lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && lb && lb.classList.contains('is-open')) closeLightbox();
+});
+
+// WhatsApp enquiry form handler
+const form = document.getElementById('enquiry-form');
+const statusEl = document.getElementById('form-status');
+
+if (form) {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = form.name.value.trim();
+    const school = form.school.value.trim();
+    const role = form.role.value;
+    const interest = form.interest.value;
+    const message = form.message.value.trim();
+
+    const text = [
+      'Hello BotXLab,',
+      `Name: ${name}`,
+      `School: ${school}`,
+      `Role: ${role}`,
+      `Interested in: ${interest}`,
+      message ? `Notes: ${message}` : ''
+    ].filter(Boolean).join('\n');
+
+    const url = `https://wa.me/919969407199?text=${encodeURIComponent(text)}`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+
+    if (statusEl) {
+      statusEl.textContent = 'Opening WhatsApp with your enquiry details...';
+    }
+  });
+}
