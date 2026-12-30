@@ -38,51 +38,38 @@ if (hero && window.matchMedia('(pointer: fine)').matches) {
   });
 }
 
-// Gallery category filters
-const gmTabs = document.querySelectorAll('.gm-tab');
-const gmGroups = document.querySelectorAll('.gm-group');
-
-gmTabs.forEach((tab) => {
-  tab.addEventListener('click', () => {
-    const filter = tab.dataset.filter;
-    gmTabs.forEach((t) => t.classList.remove('is-active'));
-    tab.classList.add('is-active');
-
-    gmGroups.forEach((group) => {
-      const match = filter === 'all' || group.dataset.category === filter;
-      group.classList.toggle('is-hidden', !match);
-    });
-  });
+// Duplicate marquee items once for seamless infinite scrolling
+document.querySelectorAll('.mq-track').forEach((track) => {
+  track.innerHTML += track.innerHTML;
 });
 
 // Lightbox viewer
-const lb = document.getElementById('gm-lightbox');
-const lbImg = document.getElementById('gm-lb-img');
-const lbLabel = document.getElementById('gm-lb-label');
-const lbClose = document.querySelector('.gm-lb-close');
+const mqLb = document.getElementById('mq-lightbox');
+const mqLbImg = document.getElementById('mq-lb-img');
+const mqLbLabel = document.getElementById('mq-lb-label');
+const mqLbClose = document.querySelector('.mq-lb-close');
 
-document.querySelectorAll('.gm-tile').forEach((tile) => {
-  tile.addEventListener('click', () => {
-    if (!lb || !lbImg || !lbLabel) return;
-    lbImg.src = tile.dataset.src || '';
-    lbImg.alt = tile.dataset.label || '';
-    lbLabel.textContent = tile.dataset.label || '';
-    lb.classList.add('is-open');
-    lb.setAttribute('aria-hidden', 'false');
-  });
+document.addEventListener('click', (e) => {
+  const tile = e.target.closest('.mq-tile');
+  if (!tile || !mqLb || !mqLbImg || !mqLbLabel) return;
+  mqLbImg.src = tile.dataset.src || '';
+  mqLbImg.alt = tile.dataset.label || '';
+  mqLbLabel.textContent = tile.dataset.label || '';
+  mqLb.classList.add('is-open');
+  mqLb.setAttribute('aria-hidden', 'false');
 });
 
-function closeLightbox() {
-  if (!lb || !lbImg) return;
-  lb.classList.remove('is-open');
-  lb.setAttribute('aria-hidden', 'true');
-  lbImg.src = '';
+function closeMqLightbox() {
+  if (!mqLb || !mqLbImg) return;
+  mqLb.classList.remove('is-open');
+  mqLb.setAttribute('aria-hidden', 'true');
+  mqLbImg.src = '';
 }
 
-if (lbClose) lbClose.addEventListener('click', closeLightbox);
-if (lb) lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+if (mqLbClose) mqLbClose.addEventListener('click', closeMqLightbox);
+if (mqLb) mqLb.addEventListener('click', (e) => { if (e.target === mqLb) closeMqLightbox(); });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && lb && lb.classList.contains('is-open')) closeLightbox();
+  if (e.key === 'Escape' && mqLb && mqLb.classList.contains('is-open')) closeMqLightbox();
 });
 
 // WhatsApp enquiry form handler
