@@ -1,4 +1,4 @@
-/* BotXLab — Full Stylesheet (with Scrolling Marquee Gallery) */
+/* BotXLab — Full Stylesheet (Clean & Aligned Marquee Gallery) */
 :root {
   --ink: #040b16;
   --ink-2: #0a1426;
@@ -424,18 +424,6 @@ h1, h2, h3 { font-family: var(--font-head); }
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line-light);
 }
-
-@media (max-width: 760px) {
-  .mq-head {
-    width: calc(100% - 36px);
-  }
-}
-
-@media (max-width: 480px) {
-  .mq-head {
-    width: calc(100% - 28px);
-  }
-}
 .mq-head h3 {
   margin: 0;
   font-family: var(--font-head);
@@ -447,6 +435,7 @@ h1, h2, h3 { font-family: var(--font-head); }
   font: 700 11px/1 var(--font-head);
   letter-spacing: 1.5px;
   color: #64748b;
+  white-space: nowrap;
 }
 .mq-viewport {
   width: 100%;
@@ -679,6 +668,7 @@ h1, h2, h3 { font-family: var(--font-head); }
 /* Responsive */
 @media (max-width: 1060px) {
   .container, .nav-wrap { width: calc(100% - 48px); }
+  .mq-head { width: calc(100% - 48px); }
   .hero-features { flex-wrap: wrap; gap: 16px 0; }
   .hero-feature { padding: 0 16px; }
   .partner-grid, .impact-grid, .faq-grid, .contact-grid { gap: 48px; }
@@ -694,7 +684,7 @@ h1, h2, h3 { font-family: var(--font-head); }
 
 @media (max-width: 760px) {
   html { scroll-padding-top: 74px; }
-  .container, .nav-wrap { width: calc(100% - 36px); }
+  .container, .nav-wrap, .mq-head { width: calc(100% - 36px); }
   .site-header { height: 74px; }
   .brand-logo { width: 60px; height: 60px; }
   .menu-toggle { display: block; }
@@ -732,7 +722,7 @@ h1, h2, h3 { font-family: var(--font-head); }
 }
 
 @media (max-width: 480px) {
-  .container, .nav-wrap { width: calc(100% - 28px); }
+  .container, .nav-wrap, .mq-head { width: calc(100% - 28px); }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .outcome-grid, .form-row { grid-template-columns: 1fr; }
   .footer-main { flex-wrap: wrap; align-items: flex-start; }
